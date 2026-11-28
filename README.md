@@ -47,6 +47,11 @@ A multi-tenant enterprise application for supplier onboarding, compliance eviden
 
 [Source code](https://github.com/Mohammedkhalandar/supplyguard-portfolio) · [Engineering review](https://github.com/Mohammedkhalandar/supplyguard-portfolio/blob/main/docs/PORTFOLIO.md) · [All screenshots](https://github.com/Mohammedkhalandar/supplyguard-portfolio#application-screenshots)
 
+## Engineering case studies
+
+- **SUPPLYGUARD — authorization and document safety:** [Testing evidence](https://github.com/Mohammedkhalandar/supplyguard-portfolio/blob/main/docs/TESTING.md) describes tenant and role denial, checksum verification, ClamAV integration and bounded synthetic load (600/600 successful read-only requests in historical local QA). This is not a production capacity benchmark.
+- **Shaikh's Food Delivery — checkout reliability and frontend performance:** [November 17 verification report](https://github.com/Mohammedkhalandar/shaikhs-food-delivery/blob/main/TEST_REPORT.md) documents retry-safe checkout, PostgreSQL integration, layout fixes and controlled browser experiments. Historical local results: 300 tests passed, 157 browser assertions and 34 clean axe scans; median lab LCP 1.501 s mobile / 0.530 s desktop. Field acceptance remains open.
+
 ## Selected projects
 
 | Project | Engineering focus | Stack |
@@ -71,12 +76,6 @@ A multi-tenant enterprise application for supplier onboarding, compliance eviden
 | Security | OAuth2, OIDC, JWT, Keycloak, RBAC, tenant isolation |
 | Architecture | Modular monolith, layered architecture, SOLID, dependency injection |
 | Quality & tooling | Integration testing, Vitest, Playwright, Maven, Docker Compose, GitHub Actions, Postman |
-
-## Research direction
-
-**ResilienceGuard — planned research-inspired project**
-
-Exploring cascading failure analysis in distributed microservices through Java static analysis, dependency graphs, distributed tracing and controlled fault experiments. Inspired by [Uber RPCShield](https://github.com/uber-research/rpcshield). Implementation and benchmarking are future work, not completed achievements.
 
 ## Additional projects
 
