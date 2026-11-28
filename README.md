@@ -15,6 +15,19 @@
 
 **Seeking:** Junior Java Developer, Backend Developer, Software Engineer and Full-Stack Developer roles.
 
+## Engineering achievements
+
+| Achievement | Evidence |
+| --- | --- |
+| Secure multi-tenant Java application | [SUPPLYGUARD: 5/5 hosted CI jobs passed](https://github.com/Mohammedkhalandar/supplyguard-portfolio/actions/runs/46200045011) |
+| Authenticated application demonstration | [8 genuine local QA screenshots](https://github.com/Mohammedkhalandar/supplyguard-portfolio#application-screenshots) |
+| Automated full-stack quality verification | [Shaikh's Food Delivery: 300 tests, 157 browser assertions and 34 clean axe scans in historical local QA](https://github.com/Mohammedkhalandar/shaikhs-food-delivery/blob/main/TEST_REPORT.md) |
+| Automated .NET Release build and dependency audit | [CommerceOS: successful main-branch CI](https://github.com/Mohammedkhalandar/CommerceOS/actions/runs/46201158935) |
+| Dependency vulnerability remediation | [OpsPilotNext: patched cryptography dependency and verified CI before merge](https://github.com/Mohammedkhalandar/OpsPilotNext/pull/1) · [Passing repair build](https://github.com/Mohammedkhalandar/OpsPilotNext/actions/runs/46201183089) |
+| Backend and end-to-end regression verification | [IncidentIQ: passing backend and E2E jobs](https://github.com/Mohammedkhalandar/IncidentIQ/actions/runs/46200358971) |
+
+These results are scoped to their linked revisions and environments. Current npm dependency audit failures in [IncidentIQ](https://github.com/Mohammedkhalandar/IncidentIQ/actions/runs/46200358971) and [Shaikh's Food Delivery](https://github.com/Mohammedkhalandar/shaikhs-food-delivery/actions/runs/46200003747) remain open; historical passes do not establish current all-green CI or production readiness.
+
 ## Flagship project — SUPPLYGUARD
 
 ### [Enterprise Supplier Compliance & Risk Management Platform](https://github.com/Mohammedkhalandar/supplyguard-portfolio)
@@ -32,7 +45,7 @@ A multi-tenant enterprise application for supplier onboarding, compliance eviden
 
 | Engineering evidence | Result |
 | --- | --- |
-| [Hosted CI, commit 1073e50](https://github.com/Mohammedkhalandar/supplyguard-portfolio/actions/runs/46198583257) | All 5 jobs passed |
+| [Hosted CI, commit e29649e](https://github.com/Mohammedkhalandar/supplyguard-portfolio/actions/runs/46200045011) | All 5 jobs passed |
 | [Application screenshots](https://github.com/Mohammedkhalandar/supplyguard-portfolio#application-screenshots) | 8 authenticated local QA captures |
 | [Architecture](https://github.com/Mohammedkhalandar/supplyguard-portfolio/blob/main/docs/ARCHITECTURE.md) | Spring Boot modular monolith |
 | [Demo walkthrough](https://github.com/Mohammedkhalandar/supplyguard-portfolio/blob/main/docs/DEMO-WALKTHROUGH.md) | Reproducible local workflows |
