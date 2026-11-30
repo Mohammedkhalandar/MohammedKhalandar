@@ -2,7 +2,7 @@
 
 # Mohammed Khalandar
 
-### Java Backend & Full-Stack Developer
+### Junior Java Backend Developer
 
 **Secure APIs · Enterprise Applications · Database Engineering · Automated Testing**
 
@@ -26,7 +26,7 @@
 | Dependency vulnerability remediation | [OpsPilotNext: patched cryptography dependency and verified CI before merge](https://github.com/Mohammedkhalandar/OpsPilotNext/pull/1) · [Passing repair build](https://github.com/Mohammedkhalandar/OpsPilotNext/actions/runs/46201183089) |
 | Backend and end-to-end regression verification | [IncidentIQ: passing backend and E2E jobs](https://github.com/Mohammedkhalandar/IncidentIQ/actions/runs/46200358971) |
 
-These results are scoped to their linked revisions and environments. Current npm dependency audit failures in [IncidentIQ](https://github.com/Mohammedkhalandar/IncidentIQ/actions/runs/46200358971) and [Shaikh's Food Delivery](https://github.com/Mohammedkhalandar/shaikhs-food-delivery/actions/runs/46200003747) remain open; historical passes do not establish current all-green CI or production readiness.
+These results are scoped to their linked revisions and environments. The linked npm dependency audit runs for [IncidentIQ](https://github.com/Mohammedkhalandar/IncidentIQ/actions/runs/46200358971) and [Shaikh's Food Delivery](https://github.com/Mohammedkhalandar/shaikhs-food-delivery/actions/runs/46200003747) reported failures. The results apply to the revisions and checks shown in those runs.
 
 ## Flagship project — SUPPLYGUARD
 
@@ -62,17 +62,50 @@ A multi-tenant enterprise application for supplier onboarding, compliance eviden
 
 ## Engineering case studies
 
+- **ResilienceGuard — dependency failures and retry trade-offs:** Java 21, Spring Boot, and PostgreSQL. The public study records 864 paired comparisons across 24 configurations. In a recorded three-service fixture, retry-once reduced modeled impact from 7 to 4 node-trials with 6 additional attempts. [Technical case study](https://github.com/Mohammedkhalandar/resilienceguard-portfolio/blob/main/CASE_STUDY.md) · [Interactive demo](https://mohammedkhalandar.github.io/resilienceguard-portfolio/)
 - **SUPPLYGUARD — authorization and document safety:** [Testing evidence](https://github.com/Mohammedkhalandar/supplyguard-portfolio/blob/main/docs/TESTING.md) describes tenant and role denial, checksum verification, ClamAV integration and bounded synthetic load (600/600 successful read-only requests in historical local QA). This is not a production capacity benchmark.
 - **Shaikh's Food Delivery — checkout reliability and frontend performance:** [November 17 verification report](https://github.com/Mohammedkhalandar/shaikhs-food-delivery/blob/main/TEST_REPORT.md) documents retry-safe checkout, PostgreSQL integration, layout fixes and controlled browser experiments. Historical local results: 300 tests passed, 157 browser assertions and 34 clean axe scans; median lab LCP 1.501 s mobile / 0.530 s desktop. Field acceptance remains open.
 
-## Selected projects
+## Public repository index
 
-| Project | Engineering focus | Stack |
-| --- | --- | --- |
-| [Shaikh's Food Delivery](https://github.com/Mohammedkhalandar/shaikhs-food-delivery) | Multi-role ordering, server-priced checkout, restaurant operations, delivery lifecycle; cash on delivery | Next.js, TypeScript, Prisma, PostgreSQL |
-| [IncidentIQ](https://github.com/Mohammedkhalandar/IncidentIQ) | Incident lifecycle, assignment, JWT security, Flyway migrations, REST APIs | Java 21, Spring Boot, React, MySQL |
-| [CommerceOS](https://github.com/Mohammedkhalandar/CommerceOS) | Modular e-commerce API, inventory reservations, Redis caching, background workers | C#, .NET 10, EF Core, MySQL, Redis |
-| [OpsPilotNext](https://github.com/Mohammedkhalandar/OpsPilotNext) | Company and employee APIs, layered architecture, JWT, Unit of Work | C#, ASP.NET Core, EF Core, SQL Server |
+**Java backend & reliability**
+
+| Repository | Focus |
+| --- | --- |
+| [SUPPLYGUARD](https://github.com/Mohammedkhalandar/supplyguard-portfolio) | Supplier compliance, versioned evidence and staged approvals. |
+| [ResilienceGuard](https://github.com/Mohammedkhalandar/resilienceguard-portfolio) | Public case study, recorded benchmarks and an interactive demo. |
+| [IncidentIQ](https://github.com/Mohammedkhalandar/IncidentIQ) | Report, assign and resolve incidents through a shared queue. |
+
+**Full-stack workflows**
+
+| Repository | Focus |
+| --- | --- |
+| [Shaikh’s Food Delivery](https://github.com/Mohammedkhalandar/shaikhs-food-delivery) | Server-priced checkout, restaurant operations and cash-on-delivery. |
+| [Shaikh’s Food Delivery demo](https://github.com/Mohammedkhalandar/shaikhs-food-delivery-demo) | Companion storefront with a fictional ordering experience. |
+| [ShopSphere](https://github.com/Mohammedkhalandar/Ecommerece) | Group capstone for an e-commerce workflow. |
+
+**APIs & data**
+
+| Repository | Focus |
+| --- | --- |
+| [CommerceOS](https://github.com/Mohammedkhalandar/CommerceOS) | Modular commerce backend with inventory reservations and order APIs. |
+| [OpsPilotNext](https://github.com/Mohammedkhalandar/OpsPilotNext) | Company and employee APIs with layered architecture and JWT sessions. |
+| [Student Management API](https://github.com/Mohammedkhalandar/StudentManagementAPI) | Student record APIs with versioning, authentication and health checks. |
+
+**Practice**
+
+| Repository | Focus |
+| --- | --- |
+| [LeetCode Solutions](https://github.com/Mohammedkhalandar/LeetCode-Solutions) | Algorithm practice and solution notes. |
+
+**Other repositories**
+
+| Repository | Focus |
+| --- | --- |
+| [FoodDelivery-master](https://github.com/Mohammedkhalandar/FoodDelivery-master) | Reference sample for an ASP.NET food delivery application. |
+| [web-bugs](https://github.com/Mohammedkhalandar/web-bugs) | Web Compatibility community issue tracker repository. |
+| [sample](https://github.com/Mohammedkhalandar/sample) | Empty repository. |
+| [GitHub profile README](https://github.com/Mohammedkhalandar/MohammedKhalandar) | GitHub profile and public project directory. |
 
 ## Technical skills
 
@@ -89,10 +122,6 @@ A multi-tenant enterprise application for supplier onboarding, compliance eviden
 | Security | OAuth2, OIDC, JWT, Keycloak, RBAC, tenant isolation |
 | Architecture | Modular monolith, layered architecture, SOLID, dependency injection |
 | Quality & tooling | Integration testing, Vitest, Playwright, Maven, Docker Compose, GitHub Actions, Postman |
-
-## Additional projects
-
-[StudentManagementAPI](https://github.com/Mohammedkhalandar/StudentManagementAPI) · [ShopSphere](https://github.com/Mohammedkhalandar/Ecommerece) · [FoodDelivery-master](https://github.com/Mohammedkhalandar/FoodDelivery-master)
 
 ## Connect
 
